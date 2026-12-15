@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+build/
+build-*/
+dist/
+dist-*/
+release-*/
+payload-bear/
+*.spec.bak
+
+# Logs and local runtime data
+*.log
+config.json
+history.json
+accounts.dat
+*.dat
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

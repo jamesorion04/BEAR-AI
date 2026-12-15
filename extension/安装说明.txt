@@ -1,0 +1,19 @@
+TaskPilot ChatGPT Bridge 安装说明
+
+1. 打开 Edge 或 Chrome 的扩展管理页：
+   - Edge：edge://extensions
+   - Chrome：chrome://extensions
+
+2. 打开“开发者模式”。
+
+3. 选择“加载解压缩的扩展”，选中本文件夹：
+   extension
+
+4. 保持 TaskPilot.exe 正在运行。回到 TaskPilot 控制台，确认桥接令牌已自动写入
+   bridge-config.js；如果没有自动写入，请复制页面中的令牌，参考
+   bridge-config.example.js 手动创建 bridge-config.js。
+
+5. 在 TaskPilot 中按 Ctrl+Alt+G 分析任务，然后点击“填入 ChatGPT（扩展）”。
+   打开或刷新 ChatGPT 页面后，提示词会自动进入输入框。
+
+注意：扩展只负责填入文字，不会自动点击发送。请你确认内容后手动发送。

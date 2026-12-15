@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "BEAR AI Bridge",
+  "version": "1.0.0",
+  "description": "从本地 BEAR AI 接收提示词并填入多个 AI 网页输入框；不会自动点击发送。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "http://127.0.0.1:17653/*",
+    "http://localhost:17653/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*",
+        "https://chat.deepseek.com/*",
+        "https://www.kimi.com/*",
+        "https://kimi.moonshot.cn/*",
+        "https://www.doubao.com/*",
+        "https://chat.qwen.ai/*",
+        "https://tongyi.aliyun.com/*",
+        "https://copilot.microsoft.com/*",
+        "https://www.perplexity.ai/*",
+        "https://yuanbao.tencent.com/*"
+      ],
+      "js": ["bridge-config.js", "content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
